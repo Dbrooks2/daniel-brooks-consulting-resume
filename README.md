@@ -52,4 +52,4 @@ Phone: (703) 350-9605
 Location: Chicago, IL
 
 ---
-*Generated with AI-powered resume optimization tools*
+*Generated with AI-powered resume optimization tools*# daniel-brooks-consulting-resume
